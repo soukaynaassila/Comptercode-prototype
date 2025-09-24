@@ -1,11 +1,11 @@
 let competences = ["C1", "C2", "C3", "C5", "C2"];
 
-function comptercode(tableau, codechoise) {
+function comptercode(competences, codechoise) {
     let g = 0;
     // باش نحول للحروف الكبيرة  toUpperCase
 
-    for (let i = 0; i < tableau.length; i++) {
-        if (tableau[i].toUpperCase() === codechoise.toUpperCase()) {
+    for (let i = 0; i < competences.length; i++) {
+        if (competences[i].toUpperCase() === codechoise.toUpperCase()) {
             g++;
         }
     }
